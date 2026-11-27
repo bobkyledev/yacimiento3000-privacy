@@ -1,6 +1,6 @@
 # yacimiento3000-privacy
 
-Política de privacidad de Digcremental: https://bobkyledev.github.io/yacimiento3000-privacy/
+Política de privacidad de Excavarium: https://bobkyledev.github.io/yacimiento3000-privacy/
 
 Borrado de cuenta: https://bobkyledev.github.io/yacimiento3000-privacy/delete-account/
 
